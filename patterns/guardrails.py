@@ -1,7 +1,7 @@
 """Pattern 8: Schema Enforcer, Semantic Boundary & Anti-Hallucination Guardrails."""
 import re
 import json
-from typing import Dict, Any, Tuple
+from typing import Any, Dict, List, Tuple
 
 class GuardrailEngine:
     def __init__(self, allowed_keys: List[str] = None, banned_patterns: List[str] = None):
